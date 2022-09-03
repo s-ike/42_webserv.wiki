@@ -3,25 +3,27 @@
 拡張子 `.conf` のファイルのみ扱う。
 
 ## コメント
+### 対応
 - `#`から`\n`までの文字列
 - `（スペース）#`から`\n`までの文字列
+### 対応外
 - `{#`から`\n`までの文字列
 - `{（スペース）#`から`\n`までの文字列
 - `}#`から`\n`までの文字列
 - `}（スペース）#`から`\n`までの文字列
 - `;#`から`\n`までの文字列
 - `;（スペース）#`から`\n`までの文字列
-- `\#comment` バックスラッシュでのエスケープは対応しない
+- `\#comment` バックスラッシュでのエスケープ
 
 ## サンプル
 ```
 #comment
 # comment
-http {#comment
+http {
     # Configuration specific to HTTP and affecting all virtual servers  
 
     server {
-        listen 80; # comment
+        listen 80;
         # configuration of HTTP virtual server 1       
         location /one {
             # configuration for processing URIs starting with '/one'
