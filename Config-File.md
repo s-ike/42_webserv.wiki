@@ -6,24 +6,25 @@
 ### 対応
 - `#`から`\n`までの文字列
 - `（スペース）#`から`\n`までの文字列
-### 対応外
 - `{#`から`\n`までの文字列
 - `{（スペース）#`から`\n`までの文字列
 - `}#`から`\n`までの文字列
 - `}（スペース）#`から`\n`までの文字列
 - `;#`から`\n`までの文字列
 - `;（スペース）#`から`\n`までの文字列
+### 対応外
 - `\#comment` バックスラッシュでのエスケープ
 
 ## サンプル
 ```
 #comment
 # comment
-http {
+http { #comment
     # Configuration specific to HTTP and affecting all virtual servers  
 
     server {
-        listen 80;
+        listen #comment
+        80;#comment
         # configuration of HTTP virtual server 1       
         location /one {
             # configuration for processing URIs starting with '/one'
