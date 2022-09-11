@@ -26,6 +26,13 @@
 IPアドレスのデフォルト値は全てのインターフェイスアドレスと意味する`*`である  
 `listen *:80;` = `listen 80;` = `listen *;`
 
+### 対応外
+#### UNIXドメインソケット
+`listen unix:パス`  
+例：  
+`listen unix:/var/run/nginx.sock;`
+
+
 ## サンプル
 ```
 #comment
