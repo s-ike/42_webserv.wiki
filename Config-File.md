@@ -31,12 +31,13 @@ IPアドレスのデフォルト値は全てのインターフェイスアドレ
 listen 127.0.0:80;  
 listen 127.0:80;  
 listen 2130706432:80;（127.0.0.0:80）  
+listen 2130706433:80;（localhost:80）  
 エラー：
 listen 127:80;  
 nginx: [emerg] bind() to 0.0.0.127:80 failed (99: Cannot assign requested address)  
 listen 256:80;  
 nginx: [emerg] bind() to 0.0.1.0:80 failed (99: Cannot assign requested address)  
-listen 21307006433:80; (127.0.0.1と同ビットの10進数)  
+listen 21307006433:80;  
 nginx: [emerg] host not found in "21307006433:80" of the "listen" directive in /etc/nginx/conf.d/default.conf:3  
 
 ### 対応外
