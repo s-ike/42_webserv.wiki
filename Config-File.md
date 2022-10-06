@@ -30,6 +30,7 @@ IPアドレスのデフォルト値は全てのインターフェイスアドレ
 動く：  
 listen 127.0.0:80;  
 listen 127.0:80;  
+listen 2130706432:80;（127.0.0.0:80）  
 エラー：
 listen 127:80;  
 nginx: [emerg] bind() to 0.0.0.127:80 failed (99: Cannot assign requested address)  
