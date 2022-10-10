@@ -55,6 +55,9 @@ error_page 500 502 503 504 /50x.html;
 ```
 error_page 402;
 nginx: [emerg] invalid number of arguments in "error_page" directive in /etc/nginx/conf.d/default.conf:5
+
+error_page 402 /error.html 403;
+nginx: [emerg] invalid value "/error.html" in /etc/nginx/conf.d/default.conf:5
 ```
 
 
