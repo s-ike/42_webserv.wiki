@@ -58,6 +58,12 @@ nginx: [emerg] invalid number of arguments in "error_page" directive in /etc/ngi
 
 error_page 402 /error.html 403;
 nginx: [emerg] invalid value "/error.html" in /etc/nginx/conf.d/default.conf:5
+
+error_page 0 /error.html;
+nginx: [emerg] value "0" must be between 300 and 599 in /etc/nginx/conf.d/default.conf:5
+
+error_page 499 /error.html;
+nginx: [emerg] invalid value "499" in /etc/nginx/conf.d/default.conf:5
 ```
 
 
