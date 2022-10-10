@@ -46,6 +46,17 @@ nginx: [emerg] host not found in "21307006433:80" of the "listen" directive in /
 例：  
 `listen unix:/var/run/nginx.sock;`
 
+## error_page ディレクティブ
+example:
+```
+error_page 404             /404.html;
+error_page 500 502 503 504 /50x.html;
+```
+```
+error_page 402;
+nginx: [emerg] invalid number of arguments in "error_page" directive in /etc/nginx/conf.d/default.conf:5
+```
+
 
 ## サンプル
 ```
