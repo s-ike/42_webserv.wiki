@@ -66,6 +66,15 @@ error_page 499 /error.html;
 nginx: [emerg] invalid value "499" in /etc/nginx/conf.d/default.conf:5
 ```
 
+### 設定順
+```
+error_page 404 error1.html;
+error_page 404 error2.html;
+error_page 404 error.html;
+
+-> error1.htmlが採用される
+```
+
 
 ## サンプル
 ```
